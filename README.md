@@ -1,11 +1,12 @@
 ### santi
 
-shipping mobile apps with ai. building in public.
+building apps with ai, in public.
 
 ```
-now    → first app in closed testing on google play
-stack  → flutter · dart · python · javascript
+live   → habitry, a habit tracker for android
+now    → an app blocker for android and windows
+stack  → flutter · dart · kotlin · c# · python · javascript
 into   → e/acc, software, apps
 ```
 
-[x.com/santiagopugelj](https://x.com/santiagopugelj)
+[habitry on google play](https://play.google.com/store/apps/details?id=app.habittracker.android) · [x.com/santiagopugelj](https://x.com/santiagopugelj)
